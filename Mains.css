@@ -10,6 +10,7 @@
   position: absolute;
   top: 0;
   left: 0;
+  z-index: 1;
 }
 
 .marker {
@@ -18,4 +19,7 @@
   height: 32px;
   transform: translate(-50%, -50%);
   cursor: pointer;
+  color: rgba(44, 255, 5, 1);
+  back-ground:
+  z-index: 10;
 }
