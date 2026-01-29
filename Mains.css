@@ -1,0 +1,21 @@
+#map-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: scroll;
+  background: #111;
+}
+
+#map-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.marker {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}

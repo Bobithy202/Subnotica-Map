@@ -1,0 +1,19 @@
+{
+  "entityType": "Vehicle",
+  "vehicleClass": "Submersible",
+  "id": "VEH_001",
+  "position": {
+    "x": 98.12,
+    "y": 450.77
+  },
+  "rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 0.99
+  },
+  "power": 87,
+  "modules": [
+    "DepthModuleMk1",
+    "SonarModule"
+  ]
+}

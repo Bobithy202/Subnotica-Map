@@ -1,0 +1,14 @@
+{
+  "entityType": "Player",
+  "position": {
+    "x": 124.52,
+    "y": 678.91
+  },
+  "rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 0.38
+  },
+  "health": 100,
+  "oxygen": 45
+}

@@ -1,0 +1,89 @@
+{
+  "mapSize": { "width": 1170, "height": 1274},
+  "points": [
+    {
+      "id": "blood_kelp",
+      "x": 450,
+      "y": 900,
+      "label": "Blood Kelp Zone"
+    },
+    {
+      "id": "ship",
+      "x": 1500,
+      "y": 300,
+      "label": "Aurora"
+    },
+    {
+        "id": "dune",
+        "x": 5,
+        "y": 5,
+        "label": "Dunes"
+    },
+    {
+        "id": "mound",
+        "x": 0,
+        "y": 0,
+        "label": "Mountains"
+    },
+    {
+        "id": "forest",
+        "x": 0,
+        "y": 0,
+        "label": "Mushroom Forest"
+    },
+    {
+        "id": "bulb",
+        "x": 0,
+        "y": 0,
+        "label": "Bulb Zone"
+    },
+    {
+        "id": "grass",
+        "x": 0,
+        "y": 0,
+        "label": "Grassy Plateaus"
+    },
+    {
+        "id": "kelp",
+        "x": 0,
+        "y": 0,
+        "label": "Kelp Forest"
+    },
+    {
+        "id": "reef",
+        "x": 0,
+        "y": 0,
+        "label": "Grand Reef"
+    },
+    {
+        "id": "crag",
+        "x": 0,
+        "y": 0,
+        "label": "Crag Field"
+    },
+    {
+        "id": "reef1",
+        "x": 0,
+        "y": 0,
+        "label": "Sparse Reef"
+    },
+    {
+        "id": "treader",
+        "x": 0,
+        "y": 0,
+        "label": "Sea Treader's Path"
+    },
+    {
+        "id": "islands",
+        "x": 0,
+        "y": 0,
+        "label": "Underwater Islands"
+    },
+    {
+        "id": "shallows",
+        "x": 0,
+        "y": 0,
+        "label": "Safe Shallows"
+    }
+  ]
+}

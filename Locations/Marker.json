@@ -1,0 +1,22 @@
+{
+  "entities": [
+    {
+      "type": "Beacon",
+      "id": "BEACON_001",
+      "x": 12.4300,
+      "y": 2
+    },
+    {
+      "type": "BaseModule",
+      "id": "BASE_12",
+      "x": 200.0,
+      "y": 450.0
+    },
+    {
+      "type": "Signal",
+      "id": "SIG_Alpha",
+      "x": 500.0,
+      "y": 100.0
+    }
+  ]
+}

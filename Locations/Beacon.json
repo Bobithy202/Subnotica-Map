@@ -1,0 +1,14 @@
+{
+  "entityType": "Beacon",
+  "id": "BEACON_003",
+  "label": "Base Entrance",
+  "position": {
+    "x": -320.11,
+    "y": 1020.55
+  },
+  "color": {
+    "r": 0.2,
+    "g": 0.8,
+    "b": 1.0
+  }
+}
